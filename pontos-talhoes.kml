@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="centroides" id="centroides">
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="fid" type="float"></SimpleField>
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="timestamp" type="string"></SimpleField>
+	<SimpleField name="begin" type="string"></SimpleField>
+	<SimpleField name="end" type="string"></SimpleField>
+	<SimpleField name="altitudeMode" type="string"></SimpleField>
+	<SimpleField name="tessellate" type="int"></SimpleField>
+	<SimpleField name="extrude" type="int"></SimpleField>
+	<SimpleField name="visibility" type="int"></SimpleField>
+	<SimpleField name="drawOrder" type="int"></SimpleField>
+	<SimpleField name="icon" type="string"></SimpleField>
+	<SimpleField name="AREA HA" type="float"></SimpleField>
+	<SimpleField name="AREA_HA" type="float"></SimpleField>
+	<SimpleField name="CULTURA" type="string"></SimpleField>
+	<SimpleField name="STATUS" type="string"></SimpleField>
+</Schema>
+<Folder><name>centroides</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 28A</SimpleData>
+		<SimpleData name="fid">1</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">175</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1513323165522,-17.4841029445686</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 29</SimpleData>
+		<SimpleData name="fid">2</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">148</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1529278380124,-17.4714828469593</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 29A</SimpleData>
+		<SimpleData name="fid">3</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">158</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1671313105343,-17.4684235497368</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 28B</SimpleData>
+		<SimpleData name="fid">4</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">242</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1627268048185,-17.4796741016844</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 28C</SimpleData>
+		<SimpleData name="fid">5</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">61</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1609417251229,-17.4906318666734</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 27</SimpleData>
+		<SimpleData name="fid">6</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">254</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.171984622691,-17.4899539285491</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 32</SimpleData>
+		<SimpleData name="fid">7</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">132</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1837709677181,-17.4960935645994</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 31</SimpleData>
+		<SimpleData name="fid">8</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">110</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1787359491124,-17.5022536929456</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 16</SimpleData>
+		<SimpleData name="fid">9</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">423</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1847962689709,-17.5116207251348</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 15</SimpleData>
+		<SimpleData name="fid">10</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">83</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2021528231342,-17.5156995719019</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 14</SimpleData>
+		<SimpleData name="fid">11</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">43</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2108796202389,-17.519020181775</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMC 11</SimpleData>
+		<SimpleData name="fid">12</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">250</SimpleData>
+		<SimpleData name="CULTURA">SOA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2195007466358,-17.5149902015899</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMC 10</SimpleData>
+		<SimpleData name="fid">13</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">218</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2053064609433,-17.505641136808</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">VDQ 7</SimpleData>
+		<SimpleData name="fid">14</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">218</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2116808860828,-17.495314680446</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">VDQ 8</SimpleData>
+		<SimpleData name="fid">15</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">160</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2221790711511,-17.4989395341872</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">VV 9</SimpleData>
+		<SimpleData name="fid">16</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">252</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2317054763138,-17.507698293692</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">JLH 12</SimpleData>
+		<SimpleData name="fid">17</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">156</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2369195719578,-17.5201509523059</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">CRJ 1</SimpleData>
+		<SimpleData name="fid">18</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">51</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1974759108279,-17.5216811450657</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">CRJ 2</SimpleData>
+		<SimpleData name="fid">19</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">77</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1868248661531,-17.52833918555</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 17</SimpleData>
+		<SimpleData name="fid">20</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">115</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1771072852921,-17.5226165725967</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 18</SimpleData>
+		<SimpleData name="fid">21</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">78</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1761175476408,-17.5292894665271</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">MV 20</SimpleData>
+		<SimpleData name="fid">22</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">280</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1627584775425,-17.5230218640944</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMA 24</SimpleData>
+		<SimpleData name="fid">23</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">207</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1483442134255,-17.5213974811997</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMA 22</SimpleData>
+		<SimpleData name="fid">24</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">166</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1515909796247,-17.5081747026395</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMA 23</SimpleData>
+		<SimpleData name="fid">25</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">217</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1418542403112,-17.5053215583471</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SMA 25</SimpleData>
+		<SimpleData name="fid">26</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">265</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1341382219599,-17.5160913571462</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">REC 30</SimpleData>
+		<SimpleData name="fid">27</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">155</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1446954029873,-17.486902615501</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 11</SimpleData>
+		<SimpleData name="fid">28</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1675778154394,-17.4375607925572</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 16 </SimpleData>
+		<SimpleData name="fid">29</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1610464747631,-17.4386568579075</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 10 </SimpleData>
+		<SimpleData name="fid">30</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1784675143596,-17.43864408255</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 9</SimpleData>
+		<SimpleData name="fid">31</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1906025556035,-17.4397460979952</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 8</SimpleData>
+		<SimpleData name="fid">32</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2009420420964,-17.4396007645055</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 7</SimpleData>
+		<SimpleData name="fid">33</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2102752004389,-17.4393322872512</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 6</SimpleData>
+		<SimpleData name="fid">34</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2198331316235,-17.439916224997</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 5</SimpleData>
+		<SimpleData name="fid">35</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.229154199952,-17.4404490255559</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 40</SimpleData>
+		<SimpleData name="fid">36</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2274510975364,-17.4277211048146</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 41</SimpleData>
+		<SimpleData name="fid">37</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2186231700035,-17.4279279346013</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 3</SimpleData>
+		<SimpleData name="fid">40</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2458934071248,-17.4435450491947</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 2B</SimpleData>
+		<SimpleData name="fid">43</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2498005091883,-17.4368274367301</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 2A</SimpleData>
+		<SimpleData name="fid">44</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2598298880923,-17.4385267003842</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 2D</SimpleData>
+		<SimpleData name="fid">45</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.263103983956,-17.4298258458821</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 2C</SimpleData>
+		<SimpleData name="fid">46</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2523309896182,-17.4288485874688</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 1</SimpleData>
+		<SimpleData name="fid">47</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2312708530867,-17.4584144646503</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 2</SimpleData>
+		<SimpleData name="fid">48</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2213489895161,-17.4554597090333</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 3</SimpleData>
+		<SimpleData name="fid">49</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2114699723735,-17.4526281036961</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">SJ 4</SimpleData>
+		<SimpleData name="fid">50</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2420921681859,-17.4571978036483</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 4</SimpleData>
+		<SimpleData name="fid">51</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1987882735674,-17.449172010196</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">VDQ 6</SimpleData>
+		<SimpleData name="fid">52</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.2127490272844,-17.4680873532791</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 4B</SimpleData>
+		<SimpleData name="fid">53</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1846133126257,-17.4469915070096</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 12</SimpleData>
+		<SimpleData name="fid">54</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1781120860169,-17.4525813543536</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 13</SimpleData>
+		<SimpleData name="fid">55</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1709961432708,-17.4519015269285</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 14</SimpleData>
+		<SimpleData name="fid">56</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1618234289989,-17.4518618762959</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 15</SimpleData>
+		<SimpleData name="fid">57</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1515289001937,-17.4538481416322</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 17</SimpleData>
+		<SimpleData name="fid">58</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1418346523461,-17.4506841886305</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 19</SimpleData>
+		<SimpleData name="fid">59</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.132407460924,-17.4511447074274</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 23</SimpleData>
+		<SimpleData name="fid">61</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1206190061807,-17.4503137327073</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 21</SimpleData>
+		<SimpleData name="fid">62</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1530767061738,-17.438294359448</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 18</SimpleData>
+		<SimpleData name="fid">63</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1440367614768,-17.4394432012304</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 20</SimpleData>
+		<SimpleData name="fid">64</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1353899964212,-17.4385812022723</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 22</SimpleData>
+		<SimpleData name="fid">65</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1261031903842,-17.4386367957494</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 24</SimpleData>
+		<SimpleData name="fid">66</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1171807783574,-17.437959559489</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 26</SimpleData>
+		<SimpleData name="fid">67</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1074919502956,-17.4374545847812</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 28</SimpleData>
+		<SimpleData name="fid">68</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.0974882376121,-17.436546561393</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 29</SimpleData>
+		<SimpleData name="fid">69</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.0888956599117,-17.4326841199941</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 39</SimpleData>
+		<SimpleData name="fid">72</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1632369776719,-17.4263501544799</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 38</SimpleData>
+		<SimpleData name="fid">73</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1536353004763,-17.424713675687</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 37</SimpleData>
+		<SimpleData name="fid">74</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1465767688305,-17.4244586961944</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 36</SimpleData>
+		<SimpleData name="fid">75</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1398507423231,-17.4197444269829</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 35</SimpleData>
+		<SimpleData name="fid">76</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1310966367511,-17.4194445537694</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 34</SimpleData>
+		<SimpleData name="fid">77</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.122976950453,-17.4190246826261</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 33</SimpleData>
+		<SimpleData name="fid">78</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1135925172635,-17.4184604388364</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 32</SimpleData>
+		<SimpleData name="fid">79</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1034786482084,-17.4183933175452</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 30</SimpleData>
+		<SimpleData name="fid">80</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.0913218593227,-17.4177844325849</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 36B</SimpleData>
+		<SimpleData name="fid">81</SimpleData>
+		<SimpleData name="CULTURA"></SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1417833962018,-17.4065942544135</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 35B</SimpleData>
+		<SimpleData name="fid">82</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1342112575464,-17.4073335238783</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 34B</SimpleData>
+		<SimpleData name="fid">83</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1261693773872,-17.4079261936055</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 33B</SimpleData>
+		<SimpleData name="fid">84</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1166571566906,-17.4086692296083</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 32B</SimpleData>
+		<SimpleData name="fid">85</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1059763645793,-17.4094650502787</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">AG 30B </SimpleData>
+		<SimpleData name="fid">86</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.0907813222248,-17.4101797141212</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">P 2</SimpleData>
+		<SimpleData name="fid">94</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.120331657016,-17.5182175858007</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#centroides">
+		<SimpleData name="Name">P 10</SimpleData>
+		<SimpleData name="fid">95</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-54.1075420056561,-17.5336080963796</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
