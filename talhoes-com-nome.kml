@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="gestao_recanto__talhoes_rec" id="gestao_recanto__talhoes_rec">
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="fid" type="float"></SimpleField>
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="timestamp" type="string"></SimpleField>
+	<SimpleField name="begin" type="string"></SimpleField>
+	<SimpleField name="end" type="string"></SimpleField>
+	<SimpleField name="altitudeMode" type="string"></SimpleField>
+	<SimpleField name="tessellate" type="int"></SimpleField>
+	<SimpleField name="extrude" type="int"></SimpleField>
+	<SimpleField name="visibility" type="int"></SimpleField>
+	<SimpleField name="drawOrder" type="int"></SimpleField>
+	<SimpleField name="icon" type="string"></SimpleField>
+	<SimpleField name="AREA HA" type="float"></SimpleField>
+	<SimpleField name="AREA_HA" type="float"></SimpleField>
+	<SimpleField name="CULTURA" type="string"></SimpleField>
+	<SimpleField name="STATUS" type="string"></SimpleField>
+</Schema>
+<Folder><name>gestao_recanto__talhoes_rec</name>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 28A</SimpleData>
+		<SimpleData name="fid">1</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">175</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.154808503976,-17.4767410962707,0 -54.1557874617241,-17.4874739632255,0 -54.1562658984492,-17.4885239784473,0 -54.1566418066765,-17.4892479931114,0 -54.1568941058828,-17.4902878461878,0 -54.1567566692768,-17.4913594475293,0 -54.1562908924907,-17.4928565331045,0 -54.1553818619309,-17.4941700579188,0 -54.1546876975225,-17.4948802447985,0 -54.1517291727722,-17.4944313753761,0 -54.1519079882776,-17.4931137512516,0 -54.151039657134,-17.4918446644209,0 -54.149260312256,-17.4902800975197,0 -54.1464811673668,-17.4827092428158,0 -54.1445655636168,-17.4757499575143,0 -54.1447598910666,-17.4750087962098,0 -54.154808503976,-17.4767410962707,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 29</SimpleData>
+		<SimpleData name="fid">2</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">148</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1570391082468,-17.4648555385533,0 -54.1616102801103,-17.4728345524622,0 -54.1546410500267,-17.4765363641329,0 -54.1445495525256,-17.4748643909204,0 -54.1438008640018,-17.4710353572135,0 -54.1570391082468,-17.4648555385533,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 29A</SimpleData>
+		<SimpleData name="fid">3</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">158</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1765951152242,-17.4668724601506,0 -54.1733225178733,-17.4741034896126,0 -54.1647667299965,-17.4718142530061,0 -54.1615682630925,-17.4727356636222,0 -54.1574744408008,-17.4650280934276,0 -54.1604732240307,-17.4635937046323,0 -54.1664440168835,-17.464299801466,0 -54.1721007101041,-17.4651315108402,0 -54.1765951152242,-17.4668724601506,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 28B</SimpleData>
+		<SimpleData name="fid">4</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">242</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1732044451079,-17.4742715769945,0 -54.1697346660109,-17.4814282317682,0 -54.1570603236282,-17.4903626662203,0 -54.1559645083455,-17.4873774327376,0 -54.1549284533162,-17.4765382443531,0 -54.1613683117331,-17.4728839109832,0 -54.1647286671594,-17.4719697410407,0 -54.1732044451079,-17.4742715769945,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 28C</SimpleData>
+		<SimpleData name="fid">5</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">61</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1695820428931,-17.4817473098203,0 -54.1652182431731,-17.4870478471446,0 -54.1652822380743,-17.4870958475216,0 -54.1642335051917,-17.4889835667103,0 -54.1607726866791,-17.495275964006,0 -54.1601434469495,-17.4960100770239,0 -54.1550358620279,-17.4948336502604,0 -54.1573818593195,-17.4905016579333,0 -54.1695820428931,-17.4817473098203,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 27</SimpleData>
+		<SimpleData name="fid">6</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">254</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1826828960242,-17.4898693592241,0 -54.1805989764339,-17.4918262872111,0 -54.1793642764579,-17.4922154200968,0 -54.1779299852936,-17.4930462227671,0 -54.1753072456227,-17.4947750456686,0 -54.169540685698,-17.4969679783956,0 -54.1604363572205,-17.4960241094808,0 -54.1648352047522,-17.4878407477531,0 -54.1699156753723,-17.4819478304682,0 -54.184765099864,-17.4870544459174,0 -54.1826828960242,-17.4898693592241,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 32</SimpleData>
+		<SimpleData name="fid">7</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">132</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1883514506638,-17.5022765824429,0 -54.1821427694542,-17.5006222916652,0 -54.1765682161585,-17.4990619529928,0 -54.1761399566094,-17.4988928878921,0 -54.1758743921415,-17.498785652495,0 -54.1698318981955,-17.4970655650959,0 -54.1769090849779,-17.4940336239306,0 -54.1813672731557,-17.495474883242,0 -54.1812892634302,-17.4980934253266,0 -54.1814284945646,-17.4989769128354,0 -54.1835345831555,-17.4990583140574,0 -54.1846730283241,-17.4978073524298,0 -54.1848885670171,-17.4937439283083,0 -54.1881459913172,-17.488352307611,0 -54.1922082344047,-17.4896416399992,0 -54.1883514506638,-17.5022765824429,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 31</SimpleData>
+		<SimpleData name="fid">8</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">110</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1882691191135,-17.5024511256656,0 -54.1866656872959,-17.5064939790972,0 -54.1813531748754,-17.5050918476767,0 -54.1749719577366,-17.5041547192756,0 -54.1709884715454,-17.5033043856421,0 -54.1709724157383,-17.5032454873624,0 -54.1705892040408,-17.4975508769885,0 -54.1882691191135,-17.5024511256656,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 16</SimpleData>
+		<SimpleData name="fid">9</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">423</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1997577705261,-17.509529846089,0 -54.197023477403,-17.5193105058459,0 -54.1883630450367,-17.5186214893872,0 -54.1825718197816,-17.5180001023097,0 -54.1741619038577,-17.5179300470621,0 -54.1729494075639,-17.5178071881885,0 -54.1722488094486,-17.5172733157513,0 -54.1718362390322,-17.5167649103873,0 -54.1716445528797,-17.5156735820945,0 -54.1710294548206,-17.5036075289264,0 -54.1803131433472,-17.5050660106453,0 -54.1866413436329,-17.5064285074848,0 -54.1884774772085,-17.5025458855024,0 -54.1997577705261,-17.509529846089,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 15</SimpleData>
+		<SimpleData name="fid">10</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">83</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2044658085991,-17.5199576512221,0 -54.1971428157786,-17.519304570894,0 -54.1999000116185,-17.5097346568109,0 -54.2080957696713,-17.5151041659474,0 -54.2044658085991,-17.5199576512221,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 14</SimpleData>
+		<SimpleData name="fid">11</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">43</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2161854999593,-17.5198190326782,0 -54.2172898789519,-17.5193179271881,0 -54.2161077364994,-17.5210097695252,0 -54.2160522590821,-17.5216719334148,0 -54.2153116672154,-17.5222317765554,0 -54.2137892602416,-17.5219533729765,0 -54.2050914421721,-17.5195048729471,0 -54.2084471141725,-17.5149605250714,0 -54.2161854999593,-17.5198190326782,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMC 11</SimpleData>
+		<SimpleData name="fid">12</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">250</SimpleData>
+		<SimpleData name="CULTURA">SOA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2248311675096,-17.5153584497402,0 -54.2277487518817,-17.5179752494418,0 -54.2320920149274,-17.522026817251,0 -54.2311864546276,-17.5228710334398,0 -54.2271219633107,-17.5230952168457,0 -54.2260943814729,-17.5242008663262,0 -54.2244846553169,-17.5237937945666,0 -54.2237116277938,-17.522563528443,0 -54.2228703932632,-17.5216342262553,0 -54.2214319330453,-17.5214147400597,0 -54.2206410644467,-17.5200739838298,0 -54.216093127493,-17.5196086916233,0 -54.2085724492043,-17.5149721137381,0 -54.2118305387401,-17.5097745404,0 -54.2146074714573,-17.5047234607599,0 -54.2264752185795,-17.5126050943449,0 -54.2248311675096,-17.5153584497402,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMC 10</SimpleData>
+		<SimpleData name="fid">13</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">218</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2083050587919,-17.5150700744693,0 -54.1970619383388,-17.5075885773201,0 -54.2009536891817,-17.4958225084808,0 -54.2145569680481,-17.5047490182939,0 -54.2083050587919,-17.5150700744693,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">VDQ 7</SimpleData>
+		<SimpleData name="fid">14</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">218</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2146934566697,-17.5045768737724,0 -54.2009902970555,-17.4956611339982,0 -54.2036299717699,-17.4870301202083,0 -54.2159729249065,-17.4961089999452,0 -54.2178406214234,-17.494779617281,0 -54.2192427808534,-17.4923998748919,0 -54.221010176308,-17.4897164836764,0 -54.2231362054839,-17.486613178522,0 -54.2252149290643,-17.484595451143,0 -54.2253641615986,-17.4874028474004,0 -54.2146934566697,-17.5045768737724,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">VDQ 8</SimpleData>
+		<SimpleData name="fid">15</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">160</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2262223784739,-17.4923127736645,0 -54.2263247425449,-17.4950837015814,0 -54.2273069202115,-17.4961850670486,0 -54.2219931777198,-17.5094406949566,0 -54.2146074714573,-17.5046328672705,0 -54.2249351292583,-17.4883260391637,0 -54.2271093730059,-17.4847022995844,0 -54.2281792948962,-17.4873821147658,0 -54.2262223784739,-17.4923127736645,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">VV 9</SimpleData>
+		<SimpleData name="fid">16</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">252</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2292122215399,-17.4997722467397,0 -54.2327983944737,-17.4997901525407,0 -54.232951206435,-17.5000679872753,0 -54.2339771786653,-17.5022413109528,0 -54.2341142680728,-17.5043374616726,0 -54.2350359863926,-17.5052880739622,0 -54.2362666974686,-17.504767068611,0 -54.2384285259213,-17.5039762218354,0 -54.2461493891307,-17.5066274493183,0 -54.245036615233,-17.5072176519944,0 -54.2412174531728,-17.5070256097844,0 -54.2396599509676,-17.5082350141088,0 -54.2385294409227,-17.5088709375893,0 -54.2388495099332,-17.5100768371673,0 -54.2371104607092,-17.5131349155017,0 -54.2398719350982,-17.5144835191614,0 -54.2396344832477,-17.5153672280784,0 -54.2370479384821,-17.5157519048738,0 -54.2346198582192,-17.515622080437,0 -54.2310182018199,-17.5155568783919,0 -54.2284135443759,-17.5149156983144,0 -54.2278218010881,-17.5136740092292,0 -54.2270002618409,-17.5127372907269,0 -54.2221267310843,-17.5097966961709,0 -54.2275226421734,-17.4960487852781,0 -54.2292122215399,-17.4997722467397,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">JLH 12</SimpleData>
+		<SimpleData name="fid">17</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">156</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2423138143509,-17.5245120327354,0 -54.2400527339315,-17.5244622205667,0 -54.2370617537531,-17.5243462050911,0 -54.2345286920993,-17.524204146889,0 -54.2320283041655,-17.5218261037636,0 -54.2320844559167,-17.5218186496333,0 -54.2290658139655,-17.5190220311424,0 -54.2268232425922,-17.5168814667343,0 -54.2293926570911,-17.5166913644939,0 -54.2314472027202,-17.5167966007624,0 -54.2343731521974,-17.5168781795235,0 -54.2368308948052,-17.5168755147855,0 -54.2384688496367,-17.5166707943295,0 -54.2407433567486,-17.5170530147867,0 -54.2414326540035,-17.5166620937227,0 -54.2431331005567,-17.5173625645484,0 -54.24460688378,-17.5185557846557,0 -54.2423138143509,-17.5245120327354,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FF232323</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">CRJ 1</SimpleData>
+		<SimpleData name="fid">18</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">51</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">2 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2029184437559,-17.5222436449687,0 -54.2031081928933,-17.5245157831611,0 -54.2039713035246,-17.5260669473233,0 -54.2057876933408,-17.5272033516099,0 -54.2051036254476,-17.5286669350388,0 -54.2041367609442,-17.5277893989861,0 -54.2022596646882,-17.5269109547862,0 -54.2018711602703,-17.525550153612,0 -54.2015901773768,-17.5244236131262,0 -54.2013415620392,-17.523769858845,0 -54.2006286672057,-17.5216752979026,0 -54.1988025564117,-17.5212896082155,0 -54.1955768488894,-17.5208965518681,0 -54.1937021552499,-17.5200184352207,0 -54.1896199532369,-17.5199041950282,0 -54.1828008714569,-17.5192102951227,0 -54.1825535164507,-17.5182303681366,0 -54.1857408155649,-17.5185903060095,0 -54.1925455974551,-17.5191531049758,0 -54.196233282398,-17.5195311632858,0 -54.204186821793,-17.5201107185174,0 -54.2029184437559,-17.5222436449687,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">CRJ 2</SimpleData>
+		<SimpleData name="fid">19</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">77</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1874656658954,-17.525594440552,0 -54.1911759281145,-17.5259816552857,0 -54.1912967444468,-17.5271329015998,0 -54.1905879094364,-17.5284230875116,0 -54.188739775529,-17.5286018668067,0 -54.1901447588521,-17.5303230748886,0 -54.191561804906,-17.5341575849331,0 -54.1918213379227,-17.535960211731,0 -54.1918234638472,-17.5360274073468,0 -54.1887862286112,-17.5340693559579,0 -54.1888196623119,-17.5335593726117,0 -54.1883760988385,-17.5331445580184,0 -54.1876380930472,-17.5334259411166,0 -54.1832674329862,-17.5311290466178,0 -54.1831828189347,-17.5299739525649,0 -54.1830734820799,-17.5275085168169,0 -54.1828867292935,-17.5252354161312,0 -54.1836842258273,-17.5251622450227,0 -54.1834202725052,-17.5239557701428,0 -54.1827888766893,-17.5232954566955,0 -54.1827179959314,-17.5221365878931,0 -54.1840254881604,-17.5214158509845,0 -54.1862350055585,-17.5216557533636,0 -54.1874656658954,-17.525594440552,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 17</SimpleData>
+		<SimpleData name="fid">20</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">115</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1825103261374,-17.5215337245547,0 -54.1822681825694,-17.5242424057491,0 -54.1828230144523,-17.527430209549,0 -54.1821630260402,-17.5271186821596,0 -54.1805026497197,-17.5272712164107,0 -54.1768145972461,-17.5268929816227,0 -54.173737481965,-17.5268747607782,0 -54.1715471701774,-17.526994587317,0 -54.1718049676033,-17.5254898509009,0 -54.1718264616272,-17.5254089376272,0 -54.1717998781802,-17.5233831828633,0 -54.1717992966694,-17.5209340725082,0 -54.1718724212681,-17.5175987582801,0 -54.1740215881693,-17.5181312972033,0 -54.1780590018619,-17.5182449804232,0 -54.1822593751223,-17.5182966115913,0 -54.1825103261374,-17.5215337245547,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 18</SimpleData>
+		<SimpleData name="fid">21</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">78</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1829785486937,-17.5324399011219,0 -54.1802986011241,-17.5320805362425,0 -54.1773037315664,-17.5316659664108,0 -54.1731037271498,-17.5310806554873,0 -54.1684080188931,-17.5303065026453,0 -54.1685027101982,-17.5283155439254,0 -54.1684953853109,-17.527100052662,0 -54.1700372989368,-17.5266689070988,0 -54.1732135029497,-17.5271007203769,0 -54.1759315139086,-17.5270685043877,0 -54.1778431545491,-17.5271073147423,0 -54.1827849192111,-17.5273279404068,0 -54.1829785486937,-17.5324399011219,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">MV 20</SimpleData>
+		<SimpleData name="fid">22</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">280</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.171496073337,-17.5221168983444,0 -54.1716661574428,-17.5266470852146,0 -54.168322444338,-17.5269077427604,0 -54.1684047918214,-17.5302708247939,0 -54.1636679554626,-17.530430909708,0 -54.1588967184937,-17.5306072948704,0 -54.1540004269938,-17.5307237922413,0 -54.1541816139727,-17.5263753047462,0 -54.1551377315201,-17.5216361592588,0 -54.1559183780737,-17.5156731327719,0 -54.1607270241871,-17.5156587049206,0 -54.1655906237084,-17.5156359000782,0 -54.171261962635,-17.5159181927732,0 -54.171496073337,-17.5221168983444,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMA 24</SimpleData>
+		<SimpleData name="fid">23</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">207</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1537469071681,-17.5287591569537,0 -54.1469125035265,-17.5280729186024,0 -54.140139623103,-17.5269188656831,0 -54.1407531130038,-17.5249937409557,0 -54.1408075660538,-17.5249246499854,0 -54.1432198017454,-17.5162288339242,0 -54.1444881105981,-17.5129674683028,0 -54.1506401610041,-17.5151622399227,0 -54.1558717299365,-17.5152968711674,0 -54.1537469071681,-17.5287591569537,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMA 22</SimpleData>
+		<SimpleData name="fid">24</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">166</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1556420093768,-17.5150453632739,0 -54.150603812058,-17.5150030172592,0 -54.1448387903158,-17.5128622202513,0 -54.1491538852781,-17.5006563719665,0 -54.1570948351228,-17.5017066810452,0 -54.1556420093768,-17.5150453632739,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMA 23</SimpleData>
+		<SimpleData name="fid">25</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">217</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1491989720512,-17.5002843797753,0 -54.1445787040876,-17.5127862813238,0 -54.1376445606525,-17.5107323234846,0 -54.1349257057899,-17.5097511556549,0 -54.135906921454,-17.5060201863279,0 -54.1377628198319,-17.5027145417655,0 -54.137227156734,-17.4995583738902,0 -54.1368071534037,-17.4985077915295,0 -54.1491989720512,-17.5002843797753,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SMA 25</SimpleData>
+		<SimpleData name="fid">26</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">265</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1442163301297,-17.5128768748133,0 -54.1406831840399,-17.5247446219355,0 -54.1326503166125,-17.5226468561184,0 -54.1265945598737,-17.5207835632197,0 -54.125818240524,-17.5140895500466,0 -54.125115249488,-17.5072254023321,0 -54.1346772047827,-17.5099817042522,0 -54.1442163301297,-17.5128768748133,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">REC 30</SimpleData>
+		<SimpleData name="fid">27</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="AREA HA">155</SimpleData>
+		<SimpleData name="CULTURA">SOJA</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.143439160866,-17.4711172628484,0 -54.1443069236192,-17.4746464222519,0 -54.1460883724793,-17.481783817436,0 -54.1490287877543,-17.490439302521,0 -54.1478789356113,-17.491709140019,0 -54.1476466231352,-17.4934130309092,0 -54.1475890443362,-17.4937359743734,0 -54.1476310308831,-17.4953509426302,0 -54.1487130934086,-17.4997677840514,0 -54.1471659704302,-17.4998174513684,0 -54.1447550659265,-17.499458834023,0 -54.1438654032305,-17.4992103030568,0 -54.1433633301537,-17.4992007403308,0 -54.1424902173467,-17.4888699944997,0 -54.1415475726769,-17.4768976559352,0 -54.1408443452228,-17.4717023851919,0 -54.143439160866,-17.4711172628484,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 11</SimpleData>
+		<SimpleData name="fid">28</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1695688703655,-17.4343250825068,0 -54.1629161839882,-17.4317140819393,0 -54.1658490887352,-17.4415500429811,0 -54.1708207199526,-17.4412281388015,0 -54.1708564870837,-17.4444829477281,0 -54.1724302408503,-17.4442325778106,0 -54.1695688703655,-17.4343250825068,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 16 </SimpleData>
+		<SimpleData name="fid">29</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.162010917901,-17.4314109555036,0 -54.1584619243215,-17.4297547584998,0 -54.1579098586536,-17.4452914637257,0 -54.1657570777905,-17.4443450654378,0 -54.162010917901,-17.4314109555036,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 10 </SimpleData>
+		<SimpleData name="fid">30</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1855920085738,-17.4327911196734,0 -54.1858680414078,-17.435551448013,0 -54.1848427765959,-17.4424128356001,0 -54.183856945046,-17.4442267656518,0 -54.1726973319015,-17.4443056321758,0 -54.1700553033479,-17.4344473166772,0 -54.1855920085738,-17.4327911196734,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 9</SimpleData>
+		<SimpleData name="fid">31</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1954081742365,-17.4348577328727,0 -54.1962034353522,-17.4450737795134,0 -54.1842133446841,-17.4441561705337,0 -54.1852533015277,-17.4421986047103,0 -54.1859262147795,-17.4353471243286,0 -54.1856815190516,-17.4326554713214,0 -54.1867826498273,-17.4343683414169,0 -54.1954081742365,-17.4348577328727,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 8</SimpleData>
+		<SimpleData name="fid">32</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2049513076254,-17.4330225149133,0 -54.2058689166051,-17.4456855188332,0 -54.1965704789441,-17.4450737795134,0 -54.1957752178284,-17.4346742110768,0 -54.2049513076254,-17.4330225149133,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 7</SimpleData>
+		<SimpleData name="fid">33</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2143109192184,-17.4324719495255,0 -54.206358308061,-17.4324719495255,0 -54.2051348294213,-17.4330225149133,0 -54.2060524384011,-17.4458690406292,0 -54.215473223926,-17.446358432085,0 -54.2143109192184,-17.4324719495255,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 6</SimpleData>
+		<SimpleData name="fid">34</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2232423132875,-17.4328389931174,0 -54.2150450064022,-17.4324107755935,0 -54.2157179196539,-17.4466031278129,0 -54.2252610530429,-17.4470925192688,0 -54.2232423132875,-17.4328389931174,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 5</SimpleData>
+		<SimpleData name="fid">35</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2326630988125,-17.4336342542331,0 -54.2345594907039,-17.4481324761124,0 -54.2257504444987,-17.4472148671327,0 -54.2236093568794,-17.4329613409813,0 -54.2326630988125,-17.4336342542331,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 40</SimpleData>
+		<SimpleData name="fid">36</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.231194924445,-17.4220112071568,0 -54.2325407509486,-17.4333283845732,0 -54.2233646611515,-17.4326554713214,0 -54.2222635303759,-17.4228676422046,0 -54.231194924445,-17.4220112071568,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 41</SimpleData>
+		<SimpleData name="fid">37</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2220800085799,-17.4228676422046,0 -54.2231811393556,-17.4326554713214,0 -54.2148614846062,-17.4322884277295,0 -54.2139438756265,-17.4239075990482,0 -54.2220800085799,-17.4228676422046,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 3</SimpleData>
+		<SimpleData name="fid">40</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2346818385679,-17.4478266064525,0 -54.25915141136,-17.4492947808201,0 -54.262332455823,-17.4426879961662,0 -54.2544410185975,-17.4415256914586,0 -54.2438579283649,-17.4395069517032,0 -54.2439802762289,-17.4363870811722,0 -54.2333360120643,-17.4362647333083,0 -54.2346818385679,-17.4478266064525,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 2B</SimpleData>
+		<SimpleData name="fid">43</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.256092714761,-17.4355306461245,0 -54.2549304100533,-17.4414645175266,0 -54.2442861458888,-17.4393234299073,0 -54.2447755373446,-17.4314319926818,0 -54.256092714761,-17.4355306461245,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 2A</SimpleData>
+		<SimpleData name="fid">44</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.265268804558,-17.4351024286006,0 -54.262087760095,-17.4424433004383,0 -54.2549915839853,-17.4414645175266,0 -54.2562762365569,-17.4354694721925,0 -54.265268804558,-17.4351024286006,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 2D</SimpleData>
+		<SimpleData name="fid">45</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2696733276606,-17.4242134687081,0 -54.26532997849,-17.4348577328727,0 -54.256092714761,-17.4354082982605,0 -54.2615983686392,-17.4243969905041,0 -54.2696733276606,-17.4242134687081,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 2C</SimpleData>
+		<SimpleData name="fid">46</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2612924989793,-17.4244581644361,0 -54.2448367112766,-17.4248252080279,0 -54.2447143634126,-17.4315543405458,0 -54.255909192965,-17.4351024286006,0 -54.2612924989793,-17.4244581644361,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 1</SimpleData>
+		<SimpleData name="fid">47</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.234314794976,-17.4485606936363,0 -54.237373491575,-17.4686257433259,0 -54.2358441432755,-17.4684422215299,0 -54.2348653603638,-17.4695433523056,0 -54.2269127492064,-17.4660564381827,0 -54.2259339662947,-17.4475207367926,0 -54.234314794976,-17.4485606936363,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 2</SimpleData>
+		<SimpleData name="fid">48</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2253222269749,-17.4475819107246,0 -54.2267292274104,-17.4658729163867,0 -54.2165743547017,-17.4609178278963,0 -54.2159014414499,-17.4469701714048,0 -54.2253222269749,-17.4475819107246,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 3</SimpleData>
+		<SimpleData name="fid">49</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2157790935859,-17.4470925192688,0 -54.2163908329057,-17.4606119582364,0 -54.2065418298569,-17.4562074351338,0 -54.206174786265,-17.446297258153,0 -54.2157790935859,-17.4470925192688,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">SJ 4</SimpleData>
+		<SimpleData name="fid">50</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2593961070879,-17.4497229983439,0 -54.2582338023803,-17.4528428688749,0 -54.2538292792777,-17.4503959115957,0 -54.2517493655904,-17.4510688248475,0 -54.2490577125832,-17.4520476077592,0 -54.2461825377802,-17.4546169129024,0 -54.2450202330725,-17.4571862180455,0 -54.2452037548685,-17.4609178278963,0 -54.2433685369091,-17.4624471761958,0 -54.243429710841,-17.4636094809035,0 -54.2425121018613,-17.4664846557065,0 -54.2439191022969,-17.4685645693939,0 -54.2419615364735,-17.4704609612853,0 -54.2412274492897,-17.4715009181289,0 -54.2417168407456,-17.4724797010406,0 -54.2376181873029,-17.4706444830812,0 -54.2347430124998,-17.4483159979084,0 -54.2593961070879,-17.4497229983439,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 4</SimpleData>
+		<SimpleData name="fid">51</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2059300905371,-17.446358432085,0 -54.206297134129,-17.4561462612019,0 -54.187700258807,-17.4472148671327,0 -54.1880061284669,-17.4448290837855,0 -54.2059300905371,-17.446358432085,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">VDQ 6</SimpleData>
+		<SimpleData name="fid">52</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.2268515752744,-17.4661176121147,0 -54.2245881397911,-17.4732137882244,0 -54.2235481829474,-17.4747431365239,0 -54.2237928786754,-17.4757219194356,0 -54.2231811393556,-17.4782912245788,0 -54.2198165730966,-17.477557137395,0 -54.2188377901849,-17.4785359203067,0 -54.2173084418854,-17.4785970942386,0 -54.2111910486874,-17.4765171805513,0 -54.2067865255848,-17.4755383976396,0 -54.2053183512173,-17.4750490061838,0 -54.2035443071899,-17.4716232659929,0 -54.1992009580193,-17.4699715698294,0 -54.2040336986457,-17.4554121740181,0 -54.2268515752744,-17.4661176121147,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 4B</SimpleData>
+		<SimpleData name="fid">53</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.186091326663,-17.4442354267153,0 -54.185422110993,-17.4495891520748,0 -54.1828939629066,-17.4489942937015,0 -54.1839349650598,-17.4447559277919,0 -54.186091326663,-17.4442354267153,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 12</SimpleData>
+		<SimpleData name="fid">54</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1834888212799,-17.4448302850886,0 -54.1784325251071,-17.4620811779135,0 -54.1752351613507,-17.4594786725304,0 -54.172781370561,-17.4590325287505,0 -54.1771684510638,-17.4448302850886,0 -54.1834888212799,-17.4448302850886,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 13</SimpleData>
+		<SimpleData name="fid">55</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1768710218772,-17.4446072131986,0 -54.1704762943645,-17.4448302850886,0 -54.1702532224745,-17.447581505065,0 -54.1671302160149,-17.4475071477683,0 -54.1660892138616,-17.4588838141572,0 -54.172558298671,-17.4592556006405,0 -54.1768710218772,-17.4446072131986,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 14</SimpleData>
+		<SimpleData name="fid">56</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1668327868282,-17.4476558623616,0 -54.165791784675,-17.4591068860471,0 -54.1628918501053,-17.4570992390374,0 -54.159248342569,-17.4582889557839,0 -54.1575381247458,-17.4601478882004,0 -54.1576868393391,-17.4455738580552,0 -54.1643046387418,-17.4448302850886,0 -54.1644533533351,-17.4475071477683,0 -54.1668327868282,-17.4476558623616,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 15</SimpleData>
+		<SimpleData name="fid">57</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1573894101525,-17.4457225726485,0 -54.1574637674492,-17.4602966027937,0 -54.1559022642193,-17.4614863195402,0 -54.1516638983098,-17.4616350341336,0 -54.1484665345534,-17.4595530298271,0 -54.1468306740269,-17.4585120276739,0 -54.1451204562037,-17.4573223109273,0 -54.142666665414,-17.4572479536307,0 -54.1408820902942,-17.457396668224,0 -54.1502511096732,-17.4460200018351,0 -54.1573894101525,-17.4457225726485,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 17</SimpleData>
+		<SimpleData name="fid">58</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1496562513,-17.4459456445385,0 -54.1406590184042,-17.4568761671474,0 -54.1392462297677,-17.4570992390374,0 -54.136569367088,-17.4537531606877,0 -54.1385770140977,-17.4468379320984,0 -54.1496562513,-17.4459456445385,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 19</SimpleData>
+		<SimpleData name="fid">59</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1382795849111,-17.4467635748017,0 -54.1362719379013,-17.4539762325777,0 -54.1371642254612,-17.4551659493242,0 -54.1347847919681,-17.4551659493242,0 -54.1345617200782,-17.4539762325777,0 -54.1267542039289,-17.4566530952574,0 -54.1287618509387,-17.4472097185817,0 -54.1382795849111,-17.4467635748017,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 23</SimpleData>
+		<SimpleData name="fid">61</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1283900644554,-17.447358433175,0 -54.1272003477089,-17.4537531606877,0 -54.1121801737837,-17.4521173001612,0 -54.1124032456737,-17.4480276488449,0 -54.1283900644554,-17.447358433175,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 21</SimpleData>
+		<SimpleData name="fid">62</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1581329831191,-17.4295870392735,0 -54.1575381247458,-17.4454251434619,0 -54.1478716761801,-17.4459456445385,0 -54.1483921772568,-17.4313716143933,0 -54.1501767523766,-17.4319664727665,0 -54.1581329831191,-17.4295870392735,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 18</SimpleData>
+		<SimpleData name="fid">63</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1480947480701,-17.4316690435799,0 -54.142443593524,-17.4309254706133,0 -54.1385770140977,-17.4468379320984,0 -54.1475742469935,-17.4461687164285,0 -54.1480947480701,-17.4316690435799,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 20</SimpleData>
+		<SimpleData name="fid">64</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1421461643374,-17.4310741852066,0 -54.1382052276145,-17.4465405029118,0 -54.1286874936421,-17.447135361285,0 -54.132851502255,-17.4297357538668,0 -54.1421461643374,-17.4310741852066,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 22</SimpleData>
+		<SimpleData name="fid">65</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1325540730684,-17.4297357538668,0 -54.1283900644554,-17.4474327904717,0 -54.1191697596697,-17.4477302196583,0 -54.1246721996225,-17.4289178236035,0 -54.1325540730684,-17.4297357538668,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 24</SimpleData>
+		<SimpleData name="fid">66</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1243006146392,-17.4287126450463,0 -54.119000550985,-17.4475808716551,0 -54.109743106469,-17.4474395366243,0 -54.1159618478233,-17.4276526323154,0 -54.1243006146392,-17.4287126450463,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 26</SimpleData>
+		<SimpleData name="fid">67</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1156085102463,-17.4276526323154,0 -54.1093191013767,-17.4476515391705,0 -54.0992843141915,-17.4481462117782,0 -54.1059977281534,-17.4264512845538,0 -54.1156085102463,-17.4276526323154,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 28</SimpleData>
+		<SimpleData name="fid">68</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1056443905765,-17.4260272794615,0 -54.0990723116453,-17.448287546809,0 -54.0889668569447,-17.4458848512858,0 -54.0963869460605,-17.425037934246,0 -54.1056443905765,-17.4260272794615,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 29</SimpleData>
+		<SimpleData name="fid">69</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.0960336084836,-17.4249672667306,0 -54.0838081283213,-17.4234832489075,0 -54.0859281537829,-17.4453901786781,0 -54.0886841868831,-17.4458848512858,0 -54.0960336084836,-17.4249672667306,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 39</SimpleData>
+		<SimpleData name="fid">72</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1653584410802,-17.4203738782304,0 -54.1695278244882,-17.4342247112466,0 -54.1585036920875,-17.4296313227463,0 -54.158786362149,-17.4191018629534,0 -54.1653584410802,-17.4203738782304,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 38</SimpleData>
+		<SimpleData name="fid">73</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1585036920875,-17.4188191928918,0 -54.1582210220259,-17.4297019902617,0 -54.1497409201792,-17.4318926832388,0 -54.1484689049022,-17.4311860080849,0 -54.1503062603023,-17.4175471776148,0 -54.1585036920875,-17.4188191928918,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 37</SimpleData>
+		<SimpleData name="fid">74</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1500942577562,-17.4175471776148,0 -54.146066209379,-17.4166284999147,0 -54.1424621660942,-17.4309740055387,0 -54.1480448998099,-17.4313273431156,0 -54.1500942577562,-17.4175471776148,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 36</SimpleData>
+		<SimpleData name="fid">75</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.146066209379,-17.4076537254603,0 -54.1440875189481,-17.4157804897301,0 -54.1457835393174,-17.4167698349455,0 -54.1421794960326,-17.4311153405695,0 -54.1327807164859,-17.4296313227463,0 -54.1377981100785,-17.4085724031604,0 -54.146066209379,-17.4076537254603,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 35</SimpleData>
+		<SimpleData name="fid">76</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1373741049862,-17.4087137381912,0 -54.1325687139397,-17.4297019902617,0 -54.1243712821546,-17.4289246475924,0 -54.1302366859319,-17.4092084107989,0 -54.1373741049862,-17.4087137381912,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 34</SimpleData>
+		<SimpleData name="fid">77</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1299540158703,-17.4090670757681,0 -54.1242299471238,-17.428853980077,0 -54.1157498452771,-17.4276526323154,0 -54.1219685866313,-17.4097030834066,0 -54.1299540158703,-17.4090670757681,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 33</SimpleData>
+		<SimpleData name="fid">78</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1216152490544,-17.4099150859528,0 -54.1156085102463,-17.4274406297693,0 -54.1058563931227,-17.426309949523,0 -54.1108737867153,-17.4104097585605,0 -54.1216152490544,-17.4099150859528,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 32</SimpleData>
+		<SimpleData name="fid">79</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1105911166537,-17.4104097585605,0 -54.1057150580919,-17.4260272794615,0 -54.096104275999,-17.425037934246,0 -54.101192337107,-17.4116111063221,0 -54.1105911166537,-17.4104097585605,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 30</SimpleData>
+		<SimpleData name="fid">80</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1010510020762,-17.4113284362606,0 -54.0960336084836,-17.4248965992152,0 -54.0839494633521,-17.4235539164229,0 -54.0828187831058,-17.4128831215991,0 -54.1010510020762,-17.4113284362606,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 36B</SimpleData>
+		<SimpleData name="fid">81</SimpleData>
+		<SimpleData name="CULTURA"></SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1454302017405,-17.4047563573294,0 -54.1456422042867,-17.4075123904295,0 -54.1375861075323,-17.4084310681296,0 -54.1385047852324,-17.4055336999986,0 -54.1454302017405,-17.4047563573294,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 35B</SimpleData>
+		<SimpleData name="fid">82</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.138434117717,-17.405604367514,0 -54.1375154400169,-17.408501735645,0 -54.1300246833857,-17.4090670757681,0 -54.1308726935704,-17.4061697076372,0 -54.138434117717,-17.405604367514,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 34B</SimpleData>
+		<SimpleData name="fid">83</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1307313585396,-17.4062403751525,0 -54.1298126808395,-17.4089964082527,0 -54.121897919116,-17.4097030834066,0 -54.1223925917237,-17.4068057152757,0 -54.1307313585396,-17.4062403751525,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 33B</SimpleData>
+		<SimpleData name="fid">84</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1221805891775,-17.4068057152757,0 -54.1216152490544,-17.4099150859528,0 -54.1109444542307,-17.4103390910451,0 -54.111368459323,-17.4076537254603,0 -54.1221805891775,-17.4068057152757,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 32B</SimpleData>
+		<SimpleData name="fid">85</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1110857892614,-17.4076537254603,0 -54.1105911166537,-17.4101977560143,0 -54.101192337107,-17.4114697712913,0 -54.1015456746839,-17.408501735645,0 -54.1110857892614,-17.4076537254603,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">AG 30B </SimpleData>
+		<SimpleData name="fid">86</SimpleData>
+		<SimpleData name="STATUS">1 APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1014043396531,-17.408501735645,0 -54.1010510020762,-17.4112577687452,0 -54.0829601181366,-17.412671119053,0 -54.0823947780135,-17.4073710553988,0 -54.0931362403526,-17.4089964082527,0 -54.1014043396531,-17.408501735645,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">P 2</SimpleData>
+		<SimpleData name="fid">94</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1249935686685,-17.5075996777055,0 -54.1265648192963,-17.5223452605206,0 -54.1129070253775,-17.5252460309104,0 -54.1125444290787,-17.5201696827282,0 -54.1249935686685,-17.5075996777055,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>FFf7f7f7</color><width>0.737006</width></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#gestao_recanto__talhoes_rec">
+		<SimpleData name="Name">P 10</SimpleData>
+		<SimpleData name="fid">95</SimpleData>
+		<SimpleData name="STATUS">SEM APLICAÇÃO</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><altitudeMode>clampToGround</altitudeMode><outerBoundaryIs><LinearRing><altitudeMode>clampToGround</altitudeMode><coordinates>-54.1125086088109,-17.5216644432931,0 -54.114840872304,-17.5407168063229,0 -54.1005787512206,-17.5413211334875,0 -54.1003370203548,-17.5279050704344,0 -54.1078306771952,-17.5269381469712,0 -54.1125086088109,-17.5216644432931,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>
